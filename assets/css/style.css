@@ -258,3 +258,4 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 html[lang=ta] [data-l=en],html[lang=en] [data-l=ta]{display:none!important}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.kolam path,.kolam circle.k{stroke-dashoffset:0}.kolam .dot{opacity:.95}}
+@media (max-width:480px){.nav .brand{gap:8px;min-width:0}.nav .brand .seal{width:38px;height:38px}.nav .brand b{font-size:.92rem;line-height:1.25}.nav .brand small{display:none}}
